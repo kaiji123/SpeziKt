@@ -24,6 +24,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.PreviewParameter
 import androidx.compose.ui.tooling.preview.PreviewParameterProvider
 import edu.stanford.spezi.ui.ChoicesFormFieldItem.Option
@@ -91,7 +92,12 @@ fun ChoicesFormFieldItemComposable(
                     style = if (hasSelections) TextStyles.bodyMedium else LocalTextStyle.current
                 )
                 val image = if (expanded) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown
-                Icon(imageVector = image, contentDescription = "Dropdown")
+                Icon(
+                    imageVector = image,
+                    contentDescription = stringResource(
+                        if (expanded) R.string.choices_collapse else R.string.choices_expand
+                    )
+                )
             }
         }
 
@@ -153,7 +159,7 @@ private fun Choice(
                 if (selected) {
                     Icon(
                         imageVector = Icons.Filled.Check,
-                        contentDescription = "Dropdown"
+                        contentDescription = stringResource(R.string.choices_selected)
                     )
                 }
             }
