@@ -6,4 +6,8 @@
     <string name="viewstate_default_error_title">Error</string>
     <string name="viewstate_default_error_message">An unknown error occurred.</string>
     <string name="viewstate_confirm_title">OK</string>
+    <string name="choices_expand">Show options</string>
+    <string name="choices_collapse">Hide options</string>
+    <string name="choices_selected">Selected</string>
+    <string name="date_picker_open">Open date picker</string>
 </resources>

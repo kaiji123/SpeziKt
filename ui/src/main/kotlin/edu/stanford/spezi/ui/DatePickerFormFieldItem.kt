@@ -14,6 +14,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import edu.stanford.spezi.ui.theme.SpeziTheme
 import edu.stanford.spezi.ui.theme.TextStyles
 import edu.stanford.spezi.ui.theme.ThemePreviews
@@ -62,7 +63,7 @@ fun DatePickerFormFieldItemComposable(
         IconButton(onClick = { showDatePicker = true }) {
             Icon(
                 imageVector = Icons.Filled.DateRange,
-                contentDescription = "Calendar Icon"
+                contentDescription = stringResource(R.string.date_picker_open)
             )
         }
     }
